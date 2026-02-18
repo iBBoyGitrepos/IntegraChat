@@ -1,0 +1,3 @@
+# Schema
+
+Database schema overview.

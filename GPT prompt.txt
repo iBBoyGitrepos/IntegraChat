@@ -1,0 +1,101 @@
+=================== PROMT 1 ===========================================================
+Hi! GPT 🤖
+Main requirements:
+I need to build & integrate the software component "WhatsApp integration with system/application & AI chatbot" for-> "Yasalunak - Fatwa Management System".
+SRS:
+📊 Workflow
+User → WhatsApp
+ ⬇
+ Bot collects structured data
+ ⬇
+ System creates Fatwa Case  
+ ⬇
+ "WhatsApp qustion listing" Fatwa
+ ⬇
+ Initiator verifies & categorizes
+ ⬇
+ Assign to Mufti
+ ⬇
+ Mufti drafts Fatwa
+ ⬇
+ Approved
+ ⬇
+ Reply sent via WhatsApp
+
+User story:
+For there Darulifta 2-3 phone numbers which for the 'Sail' asking the questions with personal details & his qustion to the Darulifta and than the Darulifta Initiator role user the initialized the (question & sail info & religious tech classifications etc) for the new questions listing to preform the Fatwa complete procedure. 
+
+IntegraChat - Meta for Developers ??/:
+There is my masup old chat & discussion with GPT (for some your understanding): 
+App ID: 1803745450297186
+App Secret: f6c9142d655f733522b93c455f859a33   (Keep this private!)
+Display Name: IntegraChat
+Namespace: (leave blank)
+App Domains: whats-app-bot--ibboyforever.replit.app
+Contact Email: ibboyforever@gmail.com
+Privacy Policy URL: https://whats-app-bot--ibboyforever.replit.app/privacy-policy
+Terms of Service URL: https://whats-app-bot--ibboyforever.replit.app/terms-of-service
+User Data Deletion URL: https://whats-app-bot--ibboyforever.replit.app/delete-data
+App Icon: 1024 x 1024 image
+Category: Messenger Bots for Business
+
+
+Notes: We do project with Speck Driven Development SDD for both create system (Copilot + Codex) we need to create speck directory;
+
+Development invoirnment:
+1 VS code
+2 Copilot & Codex
+3 Github
+4 Render for hosting 
+
+Tech stack:
+Php+MySQL+(if needed js)+APIs+KEY+phon etc bla bla;
+We use the GPT-Neo huggingface for AI chatbot (if best ✔);
+We use https://developers.facebook.com/
+
+I have plaining:
+to create first sepret 'IntegraChat' app "WhatsApp integration with system/application & AI chatbot" independend, Than we go next.
+
+Now you discrib/plaining/full-details the full projuct.
+
+
+=================== PROMT 2 ===========================================================
+1️⃣ WhatsApp Behavior -
+1. Both auto detect (default is Urdu, else slam, Dowa etc are in arabic)
+2. User be able to edit answers before submit ✔ in last the AI was show all details for confirm.
+3. Use standard timing, Spouse user input after many time the chat was still continue again. 
+4. Allow voice notes
+5. Allow images
+
+2️⃣ Darulifta Workflow -
+1. when bot collect the info than ask to sail this is your 1st question, than 03 question with reconfirm the same personal info...
+2. Yes 
+3. Yes
+
+3️⃣ AI Agent Personality -
+Hybrid (suggest tone) (default start with Mufti toon)
+
+4️⃣ Technical Decisions -
+1. PHP Version 7.4.33
+2. pure PHP
+3. MySQL / MariaDB: 10.4.27 (MariaDB)
+4. 
+5. also Use exactly-> $conn = mysqli_connect("", "", "", ""); not use PDO
+
+5️⃣ Security -
+1 yes
+2 use standerd. also not more strickted.
+
+{
+  "name": "exact user words",
+  "Email": "exact user email@",
+  "gender": "exact user words",
+  "age": "18",
+  "Country": "Karachi Pakistan",
+  "maslak": "Hanafi", 
+  "user_notes": "Else user won't to ask"
+  "ai_notes": "AI was asking about user to initiator/admin"
+  "question_original": "exact text",
+  "question_ai_clean": "...",
+  "ai_category": "talaq"
+}
